@@ -1,0 +1,46 @@
+.hero-section>.swiper {
+  width: 100%;
+  height: 700px;
+}
+
+.hero-section>.swiper>.swiper-wrapper>.swiper-slide {
+  background-image: url(./images/bg1.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 20px;
+}
+
+.hero-section>.swiper>.swiper-wrapper>.swiper-slide:nth-child(2) {
+  background-image: url(./images/bg2.jpg);
+}
+
+.hero-section>.swiper>.swiper-wrapper>.swiper-slide:nth-child(3) {
+  background-image: url(./images/bg3.jpg);
+}
+
+.hero-section>.swiper>.swiper-wrapper>.swiper-slide:nth-child(4) {
+  background-image: url(./images/bg4.jpg);
+  background-position: center right;
+}
+
+.hero-section>.swiper>.swiper-button-next {
+  display: block;
+  margin-right: 149px;
+  color: white;
+}
+
+.hero-section>.swiper>.swiper-button-prev{
+  display: block;
+  margin-left: 149px;
+  color: white;
+}
+
+.hero-section>.swiper>.swiper-pagination>.swiper-pagination-bullet{
+  background: transparent;
+  border: 2px solid white;
+  opacity: 1;
+}
+
+.hero-section>.swiper>.swiper-pagination>.swiper-pagination-bullet-active{
+  background-color: white;
+}
